@@ -1,0 +1,71 @@
+﻿<Window x:Class="Kalkulator.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Калкулатор" Height="500" Width="627">
+
+    <Grid Margin="10">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="80"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- PRIKAZ -->
+        <TextBox x:Name="txtPrikaz"
+                 Grid.Row="0"
+                 FontSize="36"
+                 Text="0"
+                 HorizontalContentAlignment="Right"
+                 VerticalContentAlignment="Center"
+                 IsReadOnly="True"
+                 Margin="5"/>
+
+        <!-- DUGMAD -->
+        <Grid Grid.Row="1">
+
+            <Grid.RowDefinitions>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+
+            <!-- RED 1 -->
+            <Button Content="C" Grid.Row="0" Grid.Column="0" Click="Obrisi_Click"/>
+            <Button Content="/" Grid.Row="0" Grid.Column="1" Click="Operacija_Click"/>
+            <Button Content="*" Grid.Row="0" Grid.Column="2" Click="Operacija_Click"/>
+            <Button Content="-" Grid.Row="0" Grid.Column="3" Click="Operacija_Click"/>
+
+            <!-- RED 2 -->
+            <Button Content="7" Grid.Row="1" Grid.Column="0" Click="Broj_Click"/>
+            <Button Content="8" Grid.Row="1" Grid.Column="1" Click="Broj_Click"/>
+            <Button Content="9" Grid.Row="1" Grid.Column="2" Click="Broj_Click"/>
+            <Button Content="+" Grid.Row="1" Grid.Column="3" Click="Operacija_Click"/>
+
+            <!-- RED 3 -->
+            <Button Content="4" Grid.Row="2" Grid.Column="0" Click="Broj_Click"/>
+            <Button Content="5" Grid.Row="2" Grid.Column="1" Click="Broj_Click"/>
+            <Button Content="6" Grid.Row="2" Grid.Column="2" Click="Broj_Click"/>
+            <Button Content="=" Grid.Row="2" Grid.Column="3" Grid.RowSpan="2" Click="Jednako_Click"/>
+
+            <!-- RED 4 -->
+            <Button Content="1" Grid.Row="3" Grid.Column="0" Click="Broj_Click"/>
+            <Button Content="2" Grid.Row="3" Grid.Column="1" Click="Broj_Click"/>
+            <Button Content="3" Grid.Row="3" Grid.Column="2" Click="Broj_Click"/>
+
+            <!-- RED 5 -->
+            <Button Content="0" Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="2" Click="Broj_Click"/>
+            <Button Content="," Grid.Row="4" Grid.Column="2" Click="Tacka_Click"/>
+
+        </Grid>
+
+    </Grid>
+</Window>
